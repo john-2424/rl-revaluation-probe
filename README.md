@@ -2,7 +2,7 @@
 
 **Does an agent adapt for the reason we think it does?** Three deep-RL agents (PPO, a deep successor-representation agent and a Dyna-style replay DQN) are tested against neuroscience predictions on an 8×8 image gridworld, with linear probes on their encoders. A per-action successor-feature fix raised reward-change success from **0.00 to 0.89** (Cohen's d = 4.6, 3/3 seeds) while falsifying the mechanism it was predicted to work through.
 
-Shrikrishna Rajule · course project, Spring 2026 · simulation only (gridworld, CPU, 3 seeds)
+Shrikrishna Rajule · simulation only (gridworld, CPU, 3 seeds)
 
 ![Few-shot adaptation curves per agent and condition](results/figures/adaptation_grid.png)
 
